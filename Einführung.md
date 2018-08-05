@@ -38,6 +38,7 @@ Wenn das Setup-Skript fehlerfrei ausgeführt wurde, dann ist osTicket nun instal
 Wenn keine einfache Lösung für ein Problem zu finden ist, können die "Show Errors"-Flags in /bootstrap.php (oder /main.inc.php in älteren Versionen) aktiviert werden:
 
 *  Don't Display Errors
+
 ini_set('display_errors',0);
 ini_set('display_startup_errors',0);
 
