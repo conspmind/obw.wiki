@@ -40,11 +40,13 @@ Wenn keine einfache Lösung für ein Problem zu finden ist, können die "Show Er
 *  Don't Display Errors
 
 ini_set('display_errors',0);
+
 ini_set('display_startup_errors',0);
 
 Ändern in:
 
 ini_set('display_errors',1);
+
 ini_set('display_startup_errors',1);
 
 Dann sollten Fehler entweder im Webbrowser oder in der error.log-Datei des Servers angezeigt werden.
