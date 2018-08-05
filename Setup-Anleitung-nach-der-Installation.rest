@@ -1,4 +1,4 @@
-# Setup-Anleitung nach der Installation
+Setup-Anleitung nach der Installation
 
 Sobald osTicket installiert ist, muss es über das Admin-Panel weiter konfiguriert werden, bevor es vollständig nutzbar ist. Nur Mitarbeiter mit Admin-Rechten können auf das Admin-Panel zugreifen. 
 
@@ -15,8 +15,8 @@ osTicket wird mit generischen E-Mail-Vorlagen ausgeliefert, die für automatisch
 osTicket stützt sich beim Versand von automatischen Antworten, Mitteilungen und Warnungen auf vordefinierte Vorlagen. Jede Vorlage hat einen Satz von variablen Platzhaltern, wie unten gezeigt.
 
 ### Variablen
-**BASIS VARIABLE**
 BASE VARIABLE
+
 %{ticket.id} 	        Ticket ID (internal ID)
 %{ticket.number} 	Ticket Nummer (external ID)
 %{ticket.email} 	Email Adresse
