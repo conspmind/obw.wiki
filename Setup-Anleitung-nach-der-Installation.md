@@ -32,3 +32,42 @@ BASE VARIABLE
 * %{ticket.auth_token} 	   Auth. token used for auto-login
 * %{ticket.client_link}    Client's ticket view link
 * %{ticket.staff_link} 	   Staff's ticket view link
+
+ERWEITERBARE VARIABLEN
+
+* %{ticket.topic} 	Hilfethema
+* %{ticket.dept} 	Abteilung
+* %{ticket.staff} 	Eingesetztes Personal
+* %{ticket.team} 	Zugeordnetes Team
+
+WEITERE VARIABLEN
+
+* %{message} 	Eingehende Nachricht
+* %{response} 	Ausgehende Antwort
+* %{comments} 	Kommentare zuweisen/übernehmen
+* %{note} 	Internal note (expandable)
+* %{assignee} 	Beauftragter Mitarbeiter/Team
+* %{assigner} 	Der Mitarbeiter, der die Ticket ausstellt
+* %{signature} 	Unterschrift des Personals (Auswahl)
+* %{url} 	osTicket-Basisurl (FQDN)
+
+Es können nur bekannte (unterstützte) Variablen ersetzt werden. Nicht-Basis-Variablen hängen vom Kontext des verwendeten Template-Typs ab.
+
+1. **Neue automatische Ticket-Antwort:** 
+Autoresponse an Benutzer/Client auf neues Ticket gesendet, falls aktiviert. Soll dem Benutzer die Ticket-ID geben, mit der der Status des Tickets überprüft werden kann.
+2. **Neue Nachricht Automatische Antwort:** 
+Bestätigung an den Benutzer, wenn eine neue Nachricht an ein bestehendes Ticket angehängt wird. Dies kann per E-Mail oder webbasiert erfolgen.
+3.** Über-Grenzwert-Benachrichtigung:** 
+Ticket verweigert Kündigung. Dies ist eine einmalige Benachrichtigung, wenn der Benutzer die in der Präferenzsektion definierten maximal zulässigen offenen Tickets erreicht hat. Angemessene Begrenzung hilft bei der Kontrolle von Spam und möglichen E-Mail-Flut-Schleifen.
+4. **Ticketantwort/Antwort:** 
+Nachrichtenvorlage, die verwendet wird, wenn auf ein Ticket geantwortet wird oder der Benutzer einfach nur über eine Antwort/Antwortverfügbarkeit informiert wird.
+5.** Neuer Ticket-Alarm:** 
+Benachrichtigung der Mitarbeiter über neue Tickets.
+6.** New Message Alert:** 
+Alarm an die Mitarbeiter, wenn der Benutzer auf ein vorhandenes Ticket antwortet.
+7. **New Internal Note Alert:** 
+Alarm an ausgewählte Mitarbeiter (falls aktiviert), wenn eine interne Notiz an ein Ticket angehängt wird.
+8. **Zugewiesener Ticket-Alarm:** 
+Alarm an das Personal bei der Ticketzuweisung.
+9.**Overdue/Stale Alert: **
+Benachrichtigung des Personals bei veralteten oder überfälligen Tickets.
